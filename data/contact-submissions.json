@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Sarah",
+    "email": "sarah@test.com",
+    "message": "Testing the API",
+    "timestamp": "2026-05-23T11:36:16.131486"
+  },
+  {
+    "name": "Sarah",
+    "email": "sarah@test.com",
+    "message": "Testing API",
+    "timestamp": "2026-05-23T11:36:30.321691"
+  },
+  {
+    "name": "Sarah",
+    "email": "sarah@test.com",
+    "message": "Inquiry about June 2026 wedding",
+    "timestamp": "2026-05-23T11:37:07.988317"
+  }
+]

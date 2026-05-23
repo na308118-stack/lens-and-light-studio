@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================================
+    Lens & Light Studio — Gallery / Portfolio
+    Full scrolling gallery with categories and lightbox
+    ============================================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Lens & Light Studio</title>
+  <meta name="description" content="Browse our wedding photography portfolio. Engagements, ceremonies, and reception highlights from real weddings.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== Navigation ==================== -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Lens &amp; <span>Light</span></a>
+      <button class="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html" class="active">Portfolio</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="booking.html">Book</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ==================== Gallery Header ==================== -->
+  <div class="gallery-header">
+    <h1 class="fade-in">Our Portfolio</h1>
+    <p class="section-subtitle fade-in" style="max-width: 550px;">
+      Every wedding tells a unique story. Browse through our collection of engagements, ceremonies, and celebrations.
+    </p>
+
+    <!-- Filter Buttons -->
+    <div class="gallery-filters fade-in">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="engagements">Engagements</button>
+      <button class="filter-btn" data-filter="ceremony">Ceremony</button>
+      <button class="filter-btn" data-filter="reception">Reception</button>
+    </div>
+  </div>
+
+  <!-- ==================== Gallery Grid ==================== -->
+  <section>
+    <div class="gallery-grid stagger-children" id="galleryGrid">
+      <!-- Images loaded by JS from data.js -->
+    </div>
+  </section>
+
+  <!-- ==================== Call to Action ==================== -->
+  <section class="section-alt" style="text-align: center;">
+    <div class="container">
+      <h2 class="section-title fade-in">Ready to Create Your Gallery?</h2>
+      <p class="section-subtitle fade-in">Let's capture your love story. Book your wedding photography today.</p>
+      <div class="fade-in">
+        <a href="booking.html" class="btn btn-primary">Book Your Wedding</a>
+        <a href="contact.html" class="btn btn-ghost" style="margin-left: 12px;">Ask a Question</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Lightbox ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox">
+    <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox-nav lightbox-prev" aria-label="Previous image">&#10094;</button>
+    <button class="lightbox-nav lightbox-next" aria-label="Next image">&#10095;</button>
+    <img src="" alt="Enlarged gallery image">
+    <div class="lightbox-caption"></div>
+  </div>
+
+  <!-- ==================== Footer ==================== -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Lens &amp; <span>Light</span></a>
+        <p>Capturing timeless love stories through the art of wedding photography.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Pinterest">PN</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Portfolio</a>
+        <a href="services.html">Services</a>
+        <a href="booking.html">Book</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html">Wedding Photography</a>
+        <a href="services.html">Engagement Shoots</a>
+        <a href="services.html">Albums &amp; Prints</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:hello@lensandlight.com">hello@lensandlight.com</a>
+        <a href="tel:+15551234567">(555) 123-4567</a>
+        <a href="booking.html">Book Now</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Lens &amp; Light Studio. All rights reserved.</p>
+      <p>Crafted with love for your special day</p>
+    </div>
+  </footer>
+
+  <!-- ==================== Scripts ==================== -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Load full gallery from data.js
+    const galleryGrid = document.getElementById('galleryGrid');
+    if (galleryGrid) {
+      galleryImages.forEach(img => {
+        const item = document.createElement('div');
+        item.className = 'gallery-item' + (img.span ? ' ' + img.span : '');
+        item.dataset.category = img.category;
+
+        const imgEl = document.createElement('img');
+        imgEl.src = img.thumb;
+        imgEl.dataset.src = img.src;
+        imgEl.dataset.title = img.title;
+        imgEl.alt = img.title;
+        imgEl.loading = 'lazy';
+
+        const overlay = document.createElement('div');
+        overlay.className = 'overlay';
+        overlay.innerHTML = '<span class="category-label">' + img.category + '</span><h4>' + img.title + '</h4>';
+
+        item.appendChild(imgEl);
+        item.appendChild(overlay);
+        galleryGrid.appendChild(item);
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Book — Lens &amp; Light Studio</title>
+  <meta name="description" content="Get in touch with Lens &amp; Light Studio. Inquire about wedding photography packages, book your date, or just say hello.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== Navigation ==================== -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Lens &amp; <span>Light</span></a>
+      <button class="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ==================== Page Header ==================== -->
+  <section class="hero" style="min-height: 50vh; padding: 140px 24px 60px;">
+    <div class="hero-content">
+      <p class="hero-tagline fade-in">Let's Connect</p>
+      <h1 class="fade-in">Get in Touch</h1>
+      <p class="fade-in">We'd love to hear about your wedding plans. Send us a message or book a consultation.</p>
+    </div>
+  </section>
+
+  <!-- ==================== Contact + Booking ==================== -->
+  <section class="contact-section">
+    <div class="contact-grid">
+      <!-- Left: Contact Info -->
+      <div class="contact-info fade-in-left">
+        <h2>We're Here for You</h2>
+        <p>
+          Whether you're ready to book or just exploring, we'd love to hear from you. 
+          Fill out the form and we'll get back to you within 24 hours with availability and package details.
+        </p>
+
+        <div class="contact-detail">
+          <div class="icon">✉</div>
+          <div>
+            <h4>Email</h4>
+            <p>hello@lensandlight.com</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon">☏</div>
+          <div>
+            <h4>Phone</h4>
+            <p>(555) 123-4567</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon">◉</div>
+          <div>
+            <h4>Location</h4>
+            <p>Portland, OR · Available worldwide</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="icon">◎</div>
+          <div>
+            <h4>Response Time</h4>
+            <p>Within 24 hours</p>
+          </div>
+        </div>
+
+        <div style="margin-top: 32px;">
+          <p style="font-size: 0.85rem; color: var(--color-text-light); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 12px;">Follow Our Journey</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Pinterest">PN</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Forms -->
+      <div class="fade-in-right">
+        <!-- ===== General Contact Form ===== -->
+        <h2>Send a Message</h2>
+        <p style="color: var(--color-text-light); margin-bottom: 1.5rem;">Have a question or just want to say hello? We'd love to hear from you.</p>
+        
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" name="name" class="form-control" placeholder="Sarah & Michael" required>
+              <span class="error-message"></span>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" name="email" class="form-control" placeholder="sarah@example.com" required>
+              <span class="error-message"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactPhone">Phone Number</label>
+              <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="(555) 123-4567">
+              <span class="error-message"></span>
+            </div>
+            <div class="form-group">
+              <label for="contactDate">Event Date</label>
+              <input type="date" id="contactDate" name="event_date" class="form-control">
+              <span class="error-message"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Your Message</label>
+            <textarea id="contactMessage" name="message" class="form-control" placeholder="Tell us about your wedding plans, what package you're interested in, or anything you'd like us to know..." required></textarea>
+            <span class="error-message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+        </form>
+
+        <!-- Contact form success -->
+        <div class="form-success" id="formSuccess">
+          <div class="check-icon">✓</div>
+          <h3>Thanks for reaching out!</h3>
+          <p>We'll get back to you within 24 hours.</p>
+        </div>
+
+        <!-- Divider -->
+        <div style="display: flex; align-items: center; gap: 16px; margin: 40px 0;">
+          <div style="flex: 1; height: 1px; background: rgba(61, 51, 43, 0.1);"></div>
+          <span style="color: var(--color-text-light); font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase;">Or Book Directly</span>
+          <div style="flex: 1; height: 1px; background: rgba(61, 51, 43, 0.1);"></div>
+        </div>
+
+        <!-- ===== Booking Form ===== -->
+        <h2>Book an Inquiry</h2>
+        <p style="color: var(--color-text-light); margin-bottom: 1.5rem;">Ready to secure your date? Fill out the form below and we'll check availability.</p>
+        
+        <form id="bookingForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookName">Your Name</label>
+              <input type="text" id="bookName" name="name" class="form-control" placeholder="Your full name" required>
+              <span class="error-message"></span>
+            </div>
+            <div class="form-group">
+              <label for="bookEmail">Email</label>
+              <input type="email" id="bookEmail" name="email" class="form-control" placeholder="you@example.com" required>
+              <span class="error-message"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookPhone">Phone</label>
+              <input type="tel" id="bookPhone" name="phone" class="form-control" placeholder="(555) 123-4567" required>
+              <span class="error-message"></span>
+            </div>
+            <div class="form-group">
+              <label for="bookDate">Preferred Wedding Date</label>
+              <input type="date" id="bookDate" name="preferred_date" class="form-control">
+              <span class="error-message"></span>
+            </div>
+          </div>
+
+          <!-- Package Selection -->
+          <div class="form-group">
+            <label>Select Package</label>
+            <div class="booking-packages">
+              <div class="booking-package-option" data-package="essential">
+                <input type="radio" name="package" value="essential" id="pkgEssential">
+                <h4>Essential</h4>
+                <p class="pkg-price">$2,500</p>
+                <p style="font-size: 0.8rem; color: var(--color-text-light);">Intimate weddings, 6hrs</p>
+              </div>
+              <div class="booking-package-option" data-package="premium">
+                <input type="radio" name="package" value="premium" id="pkgPremium">
+                <h4>Premium</h4>
+                <p class="pkg-price">$4,500</p>
+                <p style="font-size: 0.8rem; color: var(--color-text-light);">Full-day, 8hrs + extras</p>
+              </div>
+              <div class="booking-package-option" data-package="deluxe">
+                <input type="radio" name="package" value="deluxe" id="pkgDeluxe">
+                <h4>Deluxe</h4>
+                <p class="pkg-price">$6,500</p>
+                <p style="font-size: 0.8rem; color: var(--color-text-light);">Ultimate, 10hrs + album</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="bookDetails">Additional Details</label>
+            <textarea id="bookDetails" name="details" class="form-control" placeholder="Tell us about your venue, expected guest count, any special requests..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Booking Inquiry</button>
+        </form>
+
+        <!-- Booking success -->
+        <div class="form-success" id="bookingSuccess">
+          <div class="check-icon">✓</div>
+          <h3>Booking inquiry received!</h3>
+          <p>We'll check availability and contact you within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== Footer ==================== -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Lens &amp; <span>Light</span></a>
+        <p>Capturing timeless love stories through the art of wedding photography.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Pinterest">PN</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <a href="index.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html">Wedding Photography</a>
+        <a href="services.html">Engagement Shoots</a>
+        <a href="services.html">Albums &amp; Prints</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:hello@lensandlight.com">hello@lensandlight.com</a>
+        <a href="tel:+15551234567">(555) 123-4567</a>
+        <a href="contact.html">Book Now</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Lens &amp; Light Studio. All rights reserved.</p>
+      <p>Crafted with love for your special day</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
